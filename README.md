@@ -1,6 +1,6 @@
 # camo-gitian.sigs
 
-Signatures for CAMO release builds. CAMO's binaries are built with [gitian](https://github.com/thedifference7717-sys/camo/tree/main/contrib/gitian):
+Signatures for CAMO release builds. CAMO's binaries are built with [gitian](https://github.com/camo-coin/camo/tree/main/contrib/gitian):
 anyone can rebuild them from the source code and get **byte-for-byte identical** files. Each builder publishes the
 hashes they got, signed with their own key, in this repository. When independent builders agree, you know the
 downloads on [camocoin.org](https://camocoin.org) were built from the public code and nothing else.
@@ -16,7 +16,7 @@ v1.0.0-win/...   v1.0.0-osx/...                   same for Windows and macOS
 
 ## CAMO's release key
 
-`thedifference7717-sys` signs with the CAMO release key:
+`Gh0st` signs with the CAMO release key:
 
 ```
 CAMO release signing <camocoin@proton.me>
@@ -30,7 +30,7 @@ on camocoin.org and in the camo repository (`contrib/gitian/gitian-pubkeys/camo-
 
 ```bash
 gpg --import gitian-pubkeys/*.asc
-gpg --verify v1.0.0-linux/thedifference7717-sys/camo-linux-0.18-build.assert.sig
+gpg --verify v1.0.2-linux/Gh0st/camo-linux-0.18-build.assert.sig
 ```
 
 Then compare the SHA-256 lines in the `.assert` files of different builders: they must be identical, and must
